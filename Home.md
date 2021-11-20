@@ -1,1 +1,7 @@
 Welcome to the Machine Agency wiki! We will put documentation and tutorials here!
+
+* [Home](https://github.com/machineagency/howto/wiki)
+* Safety
+* Machine SOPs
+  * [Silhouette Cameo V3](https://github.com/machineagency/howto/wiki/Silhouette-Cameo-V3)
+  * [Axidraw](https://github.com/machineagency/howto/wiki/Axidraw)
