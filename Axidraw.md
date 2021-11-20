@@ -21,6 +21,8 @@ questions about this machine, contact the machine manager.
 | #8 Chemicals/ spill procedures/waste disposal | N/A                                                                  |
 
 ---
+![An axidraw pen plotter!](https://github.com/machineagency/howto/blob/main/axidraw/images/axi.png)
+
 
 ## General Information
 
@@ -102,11 +104,13 @@ from EMSL, which can be found on the wiki here:
 <https://wiki.evilmadscientist.com/AxiDraw>
 
 When you launch inkscape, you will see this screen:
+![](https://github.com/machineagency/howto/blob/main/axidraw/images/inkscape-welcome.png)
 
 I choose the Adobe Illustrator keyboard option as I am already familiar with
 that set of keyboard shortcuts. The default Inkscape shortcuts are a bit
 different than Adobe’s, but I find Adobe to be more intuitive. Once you set up
 your document, you’ll see the default canvas:
+![](https://github.com/machineagency/howto/blob/main/axidraw/images/base_document.png)
 
 ### Setting up the document
 
@@ -116,11 +120,13 @@ envelope. If you don’t do this, the plugin will automatically resize your
 drawing, which can result in some unexpected behavior. To change the document
 size, navigate to File>Document Properties, which will open the Document
 properties pane:
+![](https://github.com/machineagency/howto/blob/main/axidraw/images/document_setup.png)
 
 I am going to plot with the Axidraw SE/A3, so I will resize the document to be
 the same size as a sheet of A3 paper. There’s an easy preset you can choose. I
 also switch the document to landscape, as that will allow me to dictate where in
 the work envelope the drawing will be drawn. My workspace now looks like this:
+![](https://github.com/machineagency/howto/blob/main/axidraw/images/landscape.png)
 
 Hint: Ctrl + 0 will fit the document to the view window.
 
@@ -128,6 +134,7 @@ Now, create a drawing or import an SVG. I usually obtain the SVGs from elsewhere
 and import them. I’ve included a bunch of sample SVGs in the “Example files”
 folder. Here, I’ve imported bunny.svg and moved/resized it to my desired
 location:
+![](https://github.com/machineagency/howto/blob/main/axidraw/images/bunny.png)
 
 ### Setting up the Plot
 
@@ -137,6 +144,7 @@ the extension properly). In the Config tab, select the appropriate AxiDraw model
 and machine. It will automatically search for a connected machine, but you can
 also specify a specific machine if multiple machines are connected. Here, I have
 told the extension to plot to DOODLEBOB:
+![](https://github.com/machineagency/howto/blob/main/axidraw/images/setup.png)
 
 Now, navigate to the Setup tab. Here you can set the pen raised/lowered state
 heights. This will be specific to your situation and will depend on where you
@@ -145,6 +153,7 @@ before plotting. The easiest way to dial in the correct height is to repeatedly
 hit Apply to toggle the up and down states, and tweak the percentage sliders
 and/or the pen location in the tool holder. This is usually the most annoying
 part of setting up a plot.
+![](https://github.com/machineagency/howto/blob/main/axidraw/images/height.png)
 
 It is also good practice to make sure that the height percentages here will be
 sufficient when the Axidraw arm is fully extended, as that can result in small
