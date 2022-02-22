@@ -1,10 +1,15 @@
 # General Information
 
 **Machine Manager:** Jasper Tran O’Leary (jaspero@cs.washington.edu)
+
 **Machine Location:** Machine Agency Shop (Sieg 118)
+
 **Equipment covered by SOP:** Prusa i3-mk3
+
 **Who can use the machine:** Any Machine Agency member or affiliate
+
 **How to get access:** If you have not used this machine before, email Jasper and let him know you are using it, along with any questions. Otherwise, access is open to Machine Agency members and affiliates.
+
 **How to get your access revoked:** Printing without appropriate ventilation in the case of ABS or other requisite materials.
 
 ## Rules
