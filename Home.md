@@ -7,3 +7,4 @@ Welcome to the Machine Agency wiki! We will put documentation and tutorials here
   * [Axidraw](https://github.com/machineagency/howto/wiki/Axidraw)
   * [Trotec Speedy 400](https://github.com/machineagency/howto/wiki/Trotec-Speedy-400)
   * [Ender3 3D Printer](https://github.com/machineagency/howto/wiki/Ender3-Pro)
+  * [Prusa i3-mk3 3D Printer](https://github.com/machineagency/howto/wiki/Prusa-i3-mk3)
