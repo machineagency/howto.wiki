@@ -6,4 +6,4 @@
   * [Trotec Speedy 400](https://github.com/machineagency/howto/wiki/Trotec-Speedy-400)
   * [Ender3 3D Printer](https://github.com/machineagency/howto/wiki/Ender3-Pro)
   * [Prusa i3-mk3 Printer](https://github.com/machineagency/howto/wiki/Prusa-i3-mk3)
-
+  * [Roland MDX-540](https://github.com/machineagency/howto/wiki/Roland-MDX-540)
