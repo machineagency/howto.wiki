@@ -1,18 +1,18 @@
 ### General Information
-Machine Manager: Jeremy Cyphers, cyphers@uw.edu
+**Machine Manager:** Jeremy Cyphers, cyphers@uw.edu
 
-Machine Location: Machine Agency Shop
+**Machine Location:** Machine Agency Shop
 
-Equipment covered by SOP: Roland MDX-540
+**Equipment covered by SOP:** Roland MDX-540
 
-Who can use the machine: People who have been trained by the machine manager and are documented in the machine training spreadsheet.
+**Who can use the machine:** People who have been trained by the machine manager and are documented in the machine training spreadsheet.
 
-How to get access: Follow the pre-training steps, then contact the machine manager to set up in-person training.
+**How to get access:** Follow the pre-training steps, then contact the machine manager to set up in-person training.
 
-How to get your access revoked: Not cleaning up chips/waste material, running jobs with enclosure door open, leaving the mill unattended during a job, leaving the compressor pressurized or running after use.
+**How to get your access revoked:** Not cleaning up chips/waste material, running jobs with enclosure door open, leaving the mill unattended during a job, leaving the compressor pressurized or running after use.
  
 ### Terms
-See pages 26-28 of the user manual for a description of common terms.
+See pages 26-28 of the user manual (linked at bottom of SOP) for a description of common terms.
  
 ### Rules
 * Do not operate the mill without another person present.
@@ -42,13 +42,12 @@ If you have questions about acceptable materials, contact the machine manager. T
 
 **Before training**
 
-_If you plan to use your own computer, you will need software from the Machine Agency drive:_
-* Download the VPanel folder, run setup.exe
-* Download the VPanel updater folder, run updater.exe
-* Install the Modela Driver for Windows. If you don’t do this, you may see an error saying that the machine is not found when connecting over USB. Note that you might have to have admin privileges to install this driver correctly.
-* Bring an adapter if your computer doesn’t have USB-A ports
-
-_If you plan to use the dedicated Roland computer, the above software is already installed._
+* If you plan to use your own computer, you will need software from the Machine Agency drive:
+  * Download the VPanel folder, run setup.exe
+  * Download the VPanel updater folder, run updater.exe
+  * Install the Modela Driver for Windows. If you don’t do this, you may see an error saying that the machine is not found when connecting over USB. Note that you might have to have admin privileges to install this driver correctly.
+  * Bring an adapter if your computer doesn’t have USB-A ports
+* If you plan to use the dedicated Roland computer, the above software is already installed.
 * Read the user manual and automatic toolchanger manual (except any assembly steps).
 
 **Before using the machine**
@@ -57,24 +56,21 @@ _If you plan to use the dedicated Roland computer, the above software is already
 * Turn on power switch on the right side of the mill control panel
 * Turn on worklight inside enclosure
 * Close the enclosure door, making sure that the orange interlock trigger on the inside of the door is aligned with the cutout on the frame.
-Open VPanel. Follow prompts, choose NC code.
+* Open VPanel. Follow prompts, choose NC code.
 * **Pressing ENTER to select the mode will move the machine – make sure cables, material, worklight, body parts, etc. are clear!**
 * Once the mill has stopped moving, open the enclosure door and install all the tools in the tool changer as designated in your CAM file.
-
-_For each tool:_
-* Remove the tool by gently sliding it out of the holder
-* Place the tool in the tool maintenance harness and tighten the bolt on the side to secure the tool
-* Use the wrench and then your fingers to unscrew the housing
-* Gently snap out the collet
-* Thoroughly clean the interior of the housing with a brush
-* Replace the collet and re-tighten the housing to almost tight
-* Insert the end mill inside the collet
-* Tighten completely with two fingers on the wrench and replace inside the tool changer, making sure you hear the “click” of the switch in the tool changer that registers the tool
-* Verify in VPanel that the tool has been detected in the magazine
-* In VPanel, run the automatic tool offset calculation routine for each tool you plan to use. As indicated on the screen, plug the sensing cable (seated in the brass cylinder) into the z sensor pole at the lower right. Not doing this will cause a tool crash.
-
-_After registering tools:_
-* Press “calculate” and wait for the machine to touch each tool to the pole, then repeat with each tool.
+* For each tool:
+  * Remove the tool by gently sliding it out of the holder
+  * Place the tool in the tool maintenance harness and tighten the bolt on the side to secure the tool
+  * Use the wrench and then your fingers to unscrew the housing
+  * Gently snap out the collet
+  * Thoroughly clean the interior of the housing with a brush
+  * Replace the collet and re-tighten the housing to almost tight
+  * Insert the end mill inside the collet
+  * Tighten completely with two fingers on the wrench and replace inside the tool changer, making sure you hear the “click” of the switch in the tool changer that registers the tool
+  * Verify in VPanel that the tool has been detected in the magazine
+  * In VPanel, run the automatic tool offset calculation routine for each tool you plan to use. As indicated on the screen, plug the sensing cable (seated in the brass cylinder) into the z sensor pole at the lower right. Not doing this will cause a tool crash.
+  * Press “calculate” and wait for the machine to touch each tool to the pole, then repeat with each tool.
 * In VPanel, manually home the x-y plane by jogging the machine to the point that you want your x-y plane origin to be (looking from different angles, etc.) and set the home point.
 * Then home the z-plane using the following procedure by placing the brass cylinder on the workpiece directly under the end mill. The machine will then touch the cylinder to zero the z axis.
 * Move the brass Z sensor off the machine, clear of any moving parts.
@@ -105,4 +101,4 @@ _After registering tools:_
 * [User Manual](https://rolanddga.sharepoint.com/:b:/s/dealers/ETzhmoeLdblAnEOG604Djz8B_U1jLIMaPl2WpHwKRBIMIA)
 * [Automatic Toolchanger Manual](https://rolanddga.sharepoint.com/:b:/s/dealers/EYKgwqHPIxpMoEJkDG_lipIBcGm8Ixgm-WRjPv2okXqpPA)
 
-_Both archived in Machine Agency drive_
+_(Both archived in Machine Agency drive)_
