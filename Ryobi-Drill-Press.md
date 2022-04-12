@@ -7,7 +7,7 @@
 
 **Who can use the machine:** People who have read both the SOP and user manual (linked at bottom).
 
-**How to get access:** Follow the pre-training steps, then contact the machine manager to set up in-person training.
+**How to get access:** Thoroughly read the SOP and user manual. If you are unfamiliar with the tool, please contact the machine manager for in-person training.
 
 **How to get your access revoked:** Not cleaning up chips/waste material, leaving the drill running unattended or switched on, leaving the chuck key inserted.
  
