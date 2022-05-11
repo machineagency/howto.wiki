@@ -10,3 +10,4 @@ Welcome to the Machine Agency wiki! We will put documentation and tutorials here
   * [Prusa i3-mk3 3D Printer](https://github.com/machineagency/howto/wiki/Prusa-i3-mk3)
   * [Roland MDX-540](https://github.com/machineagency/howto/wiki/Roland-MDX-540)
   * [Ryobi Drill Press](https://github.com/machineagency/howto/wiki/Ryobi-Drill-Press)
+  * [Formlabs Form 3B](https://github.com/machineagency/howto/wiki/Formlabs-Form-3B)
