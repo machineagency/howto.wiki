@@ -75,8 +75,7 @@ cutting mat, which helps you determine where your design will be cut. You can
 drag around your designs on the mat to determine where they will be cut. Here,
 I’ve laid out some Machine Agency stickers on the cutting mat:
 
-![stickers](https://github.com/machineagency/howto/blob/main/silhouette/images/stickersheet.png)
-![stickers](/silhouette/images/stickersheet.png)
+![stickers](https://github.com/machineagency/howto/blob/main/silhouette/images/sticker_layout.png)
 
 You’ll notice that I’ve tried to conserve material and left little space in
 between the stickers. This will also allow me to reuse this sheet of vinyl in
@@ -92,6 +91,8 @@ and action. If you would like to cut with more force (or you try these settings
 and find that they do not work well for your purposes) you can tweak the force
 and speed manually. I don’t need a second carriage for this project, so I’ve
 left it empty.
+
+![stickers](https://github.com/machineagency/howto/blob/main/silhouette/images/sticker_edges.png)
 
 The software has highlighted the edges of the designs in red to represent where
 the cuts will be made. This looks appropriate for what I am trying to do, so I
@@ -136,12 +137,19 @@ quickly run into limitations.
 
 ## Starter Projects
 
-Machine Agency stickers! Have you ever wanted some swanky MA branding for your
-laptop, water bottle, or other object? Make some stickers to stick on them! Some
-SVGs can be found in the branding folder. All you’ll need to do is import them
-and set up a vinyl cutting job.
+**Machine Agency stickers!** Have you ever wanted some swanky MA branding for
+your laptop, water bottle, or other object? Make some stickers to stick on them!
+Some SVGs can be found in the branding folder. All you’ll need to do is import
+them and set up a vinyl cutting job.
 
-Machine name stickers! If you’re in charge of a machine, why don’t you make a
-nice name tag for it? Same as above, but you’ll have to create the design
+![stickers](https://github.com/machineagency/howto/blob/main/silhouette/images/bottle.png)
+![stickers](https://github.com/machineagency/howto/blob/main/silhouette/images/laptop.png)
+![stickers](https://github.com/machineagency/howto/blob/main/silhouette/images/plotter.png)
+
+**Machine name stickers!** If you’re in charge of a machine, why don’t you make
+a nice name tag for it? Same as above, but you’ll have to create the design
 files/SVGs yourself. This is a good time to practice using transfer tape to
 neatly move a bunch of discrete stickers to another surface.
+
+![stickers](https://github.com/machineagency/howto/blob/main/silhouette/images/doodlebob.png)
+![stickers](https://github.com/machineagency/howto/blob/main/silhouette/images/doodlebob_transfer.png)
