@@ -1,3 +1,5 @@
+**This wiki is no longer updated and will be deleted. Please see the READMEs in the [howto repository](https://github.com/machineagency/howto) for the most current SOPs**
+
 Welcome to the Machine Agency wiki! We will put documentation and tutorials here!
 
 * [Home](https://github.com/machineagency/howto/wiki)
